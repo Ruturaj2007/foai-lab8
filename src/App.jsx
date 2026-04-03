@@ -160,7 +160,7 @@ function App() {
           <section className="chat-input-area">
             <textarea
               className="text-input"
-              placeholder="Message AI... (Press Enter to chat, 🎨 to draw)"
+              placeholder="Ask me anything... (Press Enter to chat, 🎨 to draw)"
               value={chatInput}
               onChange={(e) => setChatInput(e.target.value)}
               onKeyDown={handleKeyDown}
